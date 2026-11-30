@@ -1,0 +1,6 @@
+numpy
+scipy
+PySide6
+pyqtgraph
+pyadi-iio
+# Ettus USRP: installare UHD + bindings Python (apt install uhd-host python3-uhd)
